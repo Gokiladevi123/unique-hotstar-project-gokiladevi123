@@ -1,0 +1,28 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  2.184MB
+Step 1/7 : FROM node:alpine
+ ---> ad9cb8e35d45
+Step 2/7 : WORKDIR /app
+ ---> Using cache
+ ---> 1c531af6901b
+Step 3/7 : COPY package.json package-lock.json /app/
+ ---> Using cache
+ ---> 1df2469395bd
+Step 4/7 : RUN npm install
+ ---> Using cache
+ ---> 23140b09ac50
+Step 5/7 : COPY . /app/
+ ---> 310071f3e524
+Step 6/7 : EXPOSE 3000
+ ---> Running in a80d4d900be6
+ ---> Removed intermediate container a80d4d900be6
+ ---> 5c6976c62418
+Step 7/7 : CMD ["npm", "start"]
+ ---> Running in b266b74fc1e9
+ ---> Removed intermediate container b266b74fc1e9
+ ---> faf735813223
+Successfully built faf735813223
+Successfully tagged hotstar-clone:1.0.0
